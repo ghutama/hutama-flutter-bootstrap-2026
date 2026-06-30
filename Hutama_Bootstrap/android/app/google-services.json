@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "262736188329",
+    "project_id": "ghutama-bootstrap-2026",
+    "storage_bucket": "ghutama-bootstrap-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:262736188329:android:7d7f9b0fe8f00ec838aab8",
+        "android_client_info": {
+          "package_name": "com.example.hutama_bootstrap"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCyzPtmyzOmsXJNWYDDgOHz1mqQ01mA16c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
